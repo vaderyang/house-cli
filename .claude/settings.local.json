@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(house record:*)",
+      "Bash(house upload-attachment:*)",
+      "Bash(house read:*)",
+      "Bash(npm run build:*)",
+      "Bash(curl:*)",
+      "Bash(house search:*)",
+      "Bash(npm link)",
+      "Bash(house queue-status:*)",
+      "Bash(house list-devices:*)",
+      "Bash(house --help:*)",
+      "Bash(house list-audio-devices:*)",
+      "Bash(house documents:*)",
+      "Bash(house process-queue:*)",
+      "Bash(node:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "name": "@yourusername/house",
+  "version": "2.0.0",
+  "description": "Comprehensive CLI utility for managing House/Outline knowledge bases - import markdown, manage documents/collections, record audio, search, and more",
+  "main": "./dist/index.js",
+  "bin": {
+    "house": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "watch": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "house": "node dist/index.js",
+    "collections": "node dist/index.js collections",
+    "documents": "node dist/index.js documents",
+    "import": "node dist/index.js import",
+    "record": "node dist/index.js record",
+    "search": "node dist/index.js search"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "outline",
+    "house",
+    "markdown",
+    "import",
+    "cli",
+    "knowledge-base",
+    "documentation",
+    "wiki",
+    "outline-import",
+    "markdown-import",
+    "document-management",
+    "audio-recording",
+    "macos",
+    "ffmpeg",
+    "search",
+    "attachments"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/house.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/house/issues"
+  },
+  "homepage": "https://github.com/yourusername/house#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "glob": "^10.3.10",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "form-data": "^4.0.0",
+    "mime-types": "^2.1.35",
+    "gray-matter": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.4",
+    "@types/mime-types": "^2.1.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
